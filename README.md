@@ -29,6 +29,10 @@ You need 64-bit Windows 11 and Bluetooth.
 
 ![The Audio Mesh website](images/website.png)
 
+## Contact
+
+[Instagram](https://www.instagram.com/anshi_zyonz/) · [LinkedIn](https://www.linkedin.com/in/anshizyonz/)
+
 ## License
 
 Copyright © 2026 anshi-zyonz. All rights reserved. The source code is private and is not included here.
