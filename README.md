@@ -14,9 +14,7 @@
 
 ## Install
 
-The installer is being finished and will be added here soon. Then:
-
-1. Download `Audio-Mesh-Setup.exe`.
+1. Download `Audio-Mesh-Setup.exe` from the [site/download folder](site/download).
 2. Run it. Windows may warn about an unknown publisher, because this early version isn't signed yet.
 3. Pair your headphones with the PC, open Audio Mesh and press **Connect** on each one.
 
