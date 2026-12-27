@@ -14,7 +14,7 @@
 
 ## Install
 
-1. Download `Audio-Mesh-Setup.exe` from the [site/download folder](site/download).
+1. Download `Audio-Mesh-Setup.exe` from the [download folder](download).
 2. Run it and follow the setup steps. Windows may warn about an unknown publisher, because this early version isn't signed yet.
 3. Pair your headphones with the PC, open Audio Mesh and press **Connect** on each one.
 
@@ -26,6 +26,8 @@ You need 64-bit Windows 11 and Bluetooth.
 - Bluetooth always adds some delay. Audio Mesh lines the headphones up with each other, but can't remove the delay between picture and sound.
 
 ## The website
+
+[audio-mesh-mu.vercel.app](https://audio-mesh-mu.vercel.app/)
 
 ![The Audio Mesh website](images/website.png)
 
