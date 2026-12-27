@@ -12,13 +12,11 @@
 - Lets you delay each headphone by up to 500 ms, so they all play in sync
 - Can mute the laptop speakers while the headphones keep playing
 
-## Install
+## Get the app
 
-1. Download `Audio-Mesh-Setup.exe` from the [download folder](download).
-2. Run it and follow the setup steps. Windows may warn about an unknown publisher, because this early version isn't signed yet.
-3. Pair your headphones with the PC, open Audio Mesh and press **Connect** on each one.
+**Coming soon to the Microsoft Store.** The link will be added here on release.
 
-You need 64-bit Windows 11 and Bluetooth.
+You need 64-bit Windows 11 and Bluetooth. Once Audio Mesh is installed, pair your headphones with the PC, open the app and press **Connect** on each one.
 
 ## Current limits
 
