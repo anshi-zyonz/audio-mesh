@@ -14,7 +14,7 @@
 
 ## Get the app
 
-**Coming soon to the Microsoft Store.** The link will be added here on release.
+**[Get Audio Mesh from the Microsoft Store](https://apps.microsoft.com/detail/9NHWJVZXXTDH)**. It's free.
 
 You need 64-bit Windows 11 and Bluetooth. Once Audio Mesh is installed, pair your headphones with the PC, open the app and press **Connect** on each one.
 
